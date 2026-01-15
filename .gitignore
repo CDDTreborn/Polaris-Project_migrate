@@ -81,26 +81,29 @@ DerivedDataCache/*
 Packaged/*
 
 # ========================
-# Unreal Engine
+# Unreal Engine (Generated)
 # ========================
 Binaries/
 DerivedDataCache/
 Intermediate/
 Saved/
+Content/
 
-# Visual Studio / Rider
+# IDEs
 .vs/
 .vscode/
 .idea/
 
-# Build products
-*.exe
-*.dll
-*.pdb
-*.obj
-*.lib
+# Platform / build outputs
+Build/
+Platforms/
+Windows/
 
 # OS junk
-.DS_Store
 Thumbs.db
+.DS_Store
+
+
+files.txt
+
 
