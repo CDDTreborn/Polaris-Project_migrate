@@ -85,7 +85,12 @@ Binaries/
 DerivedDataCache/
 Intermediate/
 Saved/
-Content/
+
+# Ignore ONLY project root content
+/Content/
+
+# Allow plugin content
+!/Plugins/**/Content/**
 
 # IDE
 .vs/
@@ -102,5 +107,15 @@ Thumbs.db
 .DS_Store
 files.txt
 
+# Packaged / cooked output (NEVER commit)
+Windows/
+Platforms/
+Build/
+
+# Unreal packaged chunks / containers
+*.pak
+*.ucas
+*.utoc
+*.sig
 
 
