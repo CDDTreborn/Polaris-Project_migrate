@@ -80,30 +80,27 @@ DerivedDataCache/*
 # Packaged Folder
 Packaged/*
 
-# ========================
-# Unreal Engine (Generated)
-# ========================
+# Unreal generated / not for git
 Binaries/
 DerivedDataCache/
 Intermediate/
 Saved/
 Content/
 
-# IDEs
+# IDE
 .vs/
 .vscode/
 .idea/
 
-# Platform / build outputs
+# Common build/platform folders (optional)
 Build/
 Platforms/
 Windows/
 
-# OS junk
+# junk
 Thumbs.db
 .DS_Store
-
-
 files.txt
+
 
 
