@@ -79,3 +79,28 @@ DerivedDataCache/*
 
 # Packaged Folder
 Packaged/*
+
+# ========================
+# Unreal Engine
+# ========================
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Visual Studio / Rider
+.vs/
+.vscode/
+.idea/
+
+# Build products
+*.exe
+*.dll
+*.pdb
+*.obj
+*.lib
+
+# OS junk
+.DS_Store
+Thumbs.db
+
